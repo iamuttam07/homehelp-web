@@ -1,0 +1,11 @@
+/* Highlights the header link for the current page (React Router sets aria-current). */
+.nav-link[aria-current='page'] {
+  background-color: var(--mantine-primary-color-light);
+}
+
+/* Status filters scroll sideways on narrow screens instead of widening the page. */
+.mantine-SegmentedControl-root {
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
